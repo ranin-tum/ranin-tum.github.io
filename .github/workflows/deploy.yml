@@ -2,32 +2,31 @@ name: Deploy site to GitHub Pages
 on:
   push:
     branches: [main]
+    paths: ['.github/workflows/deploy.yml', 'parts/**']
   workflow_dispatch:
 permissions:
-  contents: read
+  contents: write
   pages: write
-  id-token: write
 concurrency:
-  group: pages
-  cancel-in-progress: true
+  group: pages-unpack
+  cancel-in-progress: false
 jobs:
-  deploy:
+  unpack:
     runs-on: ubuntu-latest
-    environment:
-      name: github-pages
-      url: ${{ steps.deployment.outputs.page_url }}
     steps:
       - uses: actions/checkout@v4
-      - name: Rebuild site from base64 parts
+      - name: Unpack site into repo root and commit
         run: |
-          mkdir -p site
-          cat parts/p* | base64 -d | tar xz -C site
-          ls site | head
-      - uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - uses: actions/upload-pages-artifact@v3
-        with:
-          path: site
-      - id: deployment
-        uses: actions/deploy-pages@v4
+          if [ ! -d parts ]; then echo "already unpacked"; exit 0; fi
+          cat parts/p* | base64 -d | tar xz -C .
+          rm -rf parts
+          touch .nojekyll
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -A
+          git commit -m "Unpack site files"
+          git push
+      - name: Trigger Pages build
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: gh api -X POST repos/${{ github.repository }}/pages/builds || true
