@@ -1,0 +1,158 @@
+{
+  "pooh": [
+    {
+      "path": "assets/disneyland-rides/pooh-01.webp",
+      "caption": "image of Pooh's Hunny Hunt1",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/174/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/pooh-02.webp",
+      "caption": "image of Pooh's Hunny Hunt2",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/174/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/pooh-03.webp",
+      "caption": "image of Pooh's Hunny Hunt3",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/174/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/pooh-04.webp",
+      "caption": "ทางเข้าหนังสือนิทาน Pooh’s Hunny Hunt",
+      "credit": "Disney Photoblography",
+      "source": "https://www.disneyphotoblography.com/2017/01/poohs-hunny-hunt.html",
+      "size": [
+        1200,
+        750
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/pooh-05.webp",
+      "caption": "honey pot vehicles",
+      "credit": "Theme Park Review",
+      "source": "https://www.themeparkreview.com/parks/p_66_4460_tokyo_disneyland_poohs_hunny_hunt",
+      "size": [
+        1200,
+        900
+      ]
+    }
+  ],
+  "monsters": [
+    {
+      "path": "assets/disneyland-rides/monsters-01.webp",
+      "caption": "image of Monsters, Inc. Ride & Go Seek!1",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/189/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/monsters-02.webp",
+      "caption": "image of Monsters, Inc. Ride & Go Seek!2",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/189/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/monsters-03.webp",
+      "caption": "image of Monsters, Inc. Ride & Go Seek!3",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/189/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/monsters-04.webp",
+      "caption": "attraction entrance",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/tdrblog/detail/211102/",
+      "size": [
+        640,
+        425
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/monsters-05.webp",
+      "caption": "Sulley and Mike in ride",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/tdrblog/detail/200219/",
+      "size": [
+        820,
+        547
+      ]
+    }
+  ],
+  "baymax": [
+    {
+      "path": "assets/disneyland-rides/baymax-01.webp",
+      "caption": "image of The Happy Ride with Baymax1",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/196/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/baymax-02.webp",
+      "caption": "image of The Happy Ride with Baymax2",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/196/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/baymax-03.webp",
+      "caption": "image of The Happy Ride with Baymax3",
+      "credit": "Tokyo Disney Resort",
+      "source": "https://www.tokyodisneyresort.jp/en/tdl/attraction/detail/196/",
+      "size": [
+        860,
+        400
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/baymax-04.webp",
+      "caption": "ride interior",
+      "credit": "WDW News Today",
+      "source": "https://wdwnt.com/2020/09/photos-take-a-closer-look-inside-the-happy-ride-with-baymax-at-tokyo-disneyland/",
+      "size": [
+        1200,
+        801
+      ]
+    },
+    {
+      "path": "assets/disneyland-rides/baymax-05.webp",
+      "caption": "ride vehicle",
+      "credit": "Ure Pia",
+      "source": "https://ure.pia.co.jp/articles/gallery/833014?img=5f6d3ddb776561189d010000",
+      "size": [
+        1200,
+        800
+      ]
+    }
+  ]
+}
